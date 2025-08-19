@@ -1,0 +1,432 @@
+
+
+Engineering Courses
+////
+
+AutoCAD (Mechanical)
+Auto CAD Mechanical Software is used for manufacturing, purpose built to accelarate the Mechanical design process. It includes all the functionality of Auto CAD
+
+Duration 45 Days
+AutoCAD 2D Course Module
+»Basic of CAD
+»Creating Orthographing, Isometric & Perspective Drawings
+»Modifying AutoCAD Drawings
+»Creating & Editing Hatching Utilities/Text
+»Enquire Information-List,Id, Distance, Area
+»Dimensioning
+»Creating & Editing Blocks
+»Design Center
+»Xref
+»Scripts Files
+»Plotting
+AutoCAD 3D Course Module
+»3D Modeling Concepts in AutoCAD
+»Viewpoint & UCS
+»Wireframe Modeling & Editing
+»Solid, Mesh, Surface(Modeling & Editing)
+»Materials, Light & Rendering
+»Working with images
+»Import & Export
+AutoCAD (CIVIL / Architecture)
+AutoCAD CIVIL is product with tools and function specially suited to architecture work.
+Architectural drafting tools enable you and document more effciently in the familiar AutoCAD envoirnment.
+
+Duration 45 Days
+AutoCAD 2D Course Module
+»Introduction to CAD Industry
+»Annotations & Dimensions
+»Drawing Setting
+»Orthographing, Isometric & Perspective Drawings
+»Editing the Drawings
+»Selection Methods
+»Layout Management
+»Scale Setting
+»Layer
+»Import & Export
+»Plotting
+AutoCAD 3D Course Module
+»3D Modeling Concepts in AutoCAD
+»Viewpoint & UCS
+»Wireframe Modeling & Editing
+»Solid, Mesh, Surface(Modeling & Editing)
+»Materials, Light & Rendering
+»Working with images
+»Import & Export
+»3D Co-ordinates Systems
+AutoCAD (Electrical)
+AutoCAD Electrical Software is used for manufacturing, purpose built to accelarate the Electrical design process. It includes all the functionality of Auto CAD
+
+Duration 45 Days
+AutoCAD 2D Course Module
+»Basic of CAD
+»Creating Orthographing, Isometric & Perspective Drawings
+»Modifying AutoCAD Drawings
+»Creating & Editing Hatching Utilities/Text
+»Enquire Information-List,Id, Distance, Area
+»Dimensioning
+»Creating & Editing Blocks
+»Design Center
+»Xref
+»Scripts Files
+»Plotting
+AutoCAD 3D Course Module
+»3D Modeling Concepts in AutoCAD
+»Viewpoint & UCS
+»Wireframe Modeling & Editing
+»Solid, Mesh, Surface(Modeling & Editing)
+»Materials, Light & Rendering
+»Working with images
+»Import & Export
+
+'
+CATIA
+
+CATIA (Computer Aided Three- Dimensional Intractive Application)
+CATIA started as an in-house development in 1977 by French aircraft manufacturer Avions Marcel Dassault, at that time customer of the CAD/CAM
+CAD software to develop Dassault's Mirage fighter jet. It was later adopted in the aerospace, automotive, shipbuilding, and other industries.
+
+Duration 45 Days
+Courses Description
+»Introduction CATAIA and Drawing Sketches.
+»Constraining Sketches nd Creating Base Feature
+»Reference Element and Sketch Based Feature
+»Creating Dressup and Hole Feature, Editing Features
+»Transformation Features and Modeling Tools
+»Working with Wireframe and Surface Design Workbanch
+»Editing and Modifying Surfaces
+»Assembly Modeling
+
+
+
+Solid Works
+
+Solid Works
+Solid Works is a 3D mechanical CAD (Computer-aided design) program that runs on Microsoft Windows and was development by Dassault System Solid Works Corp.,
+a subsidiary of Dassault System, S.A (Velizy, France).
+
+Duration 45 Days
+Courses Description
+»Introduction
+»Sketcher
+»Editing sketches
+»Part Modeling
+»Reference geometry
+»Placed features
+
+
+»Advanced modeling tools
+»Environment & Utilities
+»Assembling & Surface modeling
+»Drawing Views & Detailing
+»Sheet Metal & Weldment
+»Import/Export
+
+
+
+
+STAAD PRO
+
+STAAD PRO
+STAAD stand for Structural Analysis And Design. It is one of the software application created to help strcutural enginnerings to automation
+their task, to remove the tedious and long procedures of the manual methods.
+
+Duration 45 Days
+Courses Description
+»Classification of Structure
+»Structure Geometry nd Coordinate System
+»How to add joints and Members
+»How to assign Structural Boundary Conidtions
+»Grouping and Renumbering of Joint and Member Numbers
+»How to generates Loads and Load Combinations
+»Linear Static Analysis
+
+
+»Finite Element Information
+»How to Generate Elements and Elements Mesh
+»How to Generate Elements Loads
+»Report Generation
+»R.C.C. Design as per IS456(Beam, Column and Slabs)
+»Steel Design as per IS800
+»Interactive Design Methods
+
+
+
+
+Creo (Pro / ENGINEER)
+
+Creo (Pro / ENGINEER)
+Pro / ENGINEER is a parametric, integrated 3D CAD/CAM/CAE solution.
+It was the first to market with parametric, feature-based, associative solid modeling software.
+
+Duration 60 Days
+Courses Description
+»Pro / ENGINEER concepts & using the interface
+»Utilization internal sketches and embeded datums
+»Selecting and editing
+»Creating datum features
+»Creating sketcher geometry
+»Creating patterns
+»Measuring and inspecting models
+»Advanced reference management
+»Relation and parameters
+»Layers, Family tables & UDF
+»Assembling with constraints
+»Exploding assemblies
+
+
+»Editing surface features
+»Creating drawing & details
+»Using advance assembly feature and shirnkwrap
+»Creating & using assembly structure and skeletion
+»Creating cross-sections, display styles, and combined views
+»Understanding simplified reps
+»Introduction to sheet metal design
+»Creating and using component interfaces & flexible component
+»Bending & Unbending sheet metal geometry
+»Converting solid parts
+»Real time rendering
+
+
+
+
+3D Studio Max	
+
+
+3D Studio Max
+Autodesk 3ds Max, formerly 3D Studio Max, is professional 3D computer graphic s programe for making 3D animations, models, games and images.
+
+Duration 60 Days
+Courses Description
+»Introduction to 3d Max
+»Modeling using basic primitives
+»Spline Modeling
+»Transforming Objects
+»Customizing Working units
+»Walk through
+»Arrange object using itility tools
+»Modeling using parameteric modifiers
+»Editing poly Models
+»Landscaping & modeling using compound objects
+»Cameras
+»Lights
+»Modeling using parameteric modifiers
+»Editing poly Models
+»Landscaping & modeling using compound objects
+»Cameras
+»Lights
+»Perticls systems
+»Basic of Animation
+»Importing other formats
+»Advance Rendering
+»Projects
+
+
+
+REGULAR COURSES
+
+dca
+
+DCA (Diploma in Computer Application)
+Diploma in Computer Applications acronym is DCA. The persons who are good at maths and interested in computer technology can go on to Diploma in Computer Application. This course gives the overlay of computer applications. There is demand for skilled person for handling Computer Applications.
+
+Duration 6 Months
+Courses Description
+»Fundamental of Computer
+»M.S.Windows, Dos, Linux
+»Creating and managing Professional Document with Office Word
+»Presenting and Managing Data Effectively with M.S Excel
+»Dellivering Presention Using M.S Powerpoint
+»Basic Concept of Digital Financial Services
+»Basic Hardware and Networking
+»Knowledge of E-mail, Chatting, Social Networking Sites, Railway Reservation
+»Designing and Managing Database with M.S. Access
+»Web Page Design with HTML
+
+
+
+DTP
+
+
+DTP (Desktop Publishing)
+Desktop publishing uses computer applications, digital graphics, and multimedia formatting to create electronic documents and presentations. Desktop publishing can create digital pages that are meant to be viewed electronically, as well as virtual pages which are transferred to physically printed pages.
+
+Desktop publishing is a relatively new advancement in media production which allows publishers to view and revise their products digitally before printing or finalizing them. Newspapers, magazines, newsletters, promotional pamphlets, flyers, and websites can all be created using desktop publishing techniques and software. Digital design and editing skills are crucial within this field, and so a strong familiarity with computers and creative software is indispensable.
+
+Duration 3 Months
+Courses Description
+» Page Maker
+This course introduces students to the concepts of desktop publishing using Microsoft Word, clip art, and PageMaker. Concepts covered include such topics as creating business cards, letterheads, flyers, brochures, newsletters, and booklets.
+
+» Corel Draw
+Corel Corporation developed and released a software program called CorelDRAW, a vector graphics editor. The software is a robust graphics suite, providing many features for users to edit graphics. These features include contrast adjustment, color balancing, adding special effects like borders to images, and it is capable of working with multiple layers and multiple pages.
+
+» Photoshop
+An image editing software developed and manufactured by Adobe Systems Inc. Photoshop is considered one of the leaders in photo editing software. The software allows users to manipulate, crop, resize, and correct color on digital photos. The software is particularly popular amongst professional photographers and graphic designers.
+
+
+
+
+TALLY
+
+
+Tally With GST
+
+Duration 6 Months
+Courses Description
+»Basic of Accounting
+»Fundamental of Tally.ERP9
+»Accounting Masters in Tally.ERP9
+»Inventory in Tally.ERP9
+»Voucher Entry in Tally.ERP9
+»Advanced Accounting in Tally.ERP9
+»Advanced Inventory in Tally.ERP9
+»Value Add Tax (VAT)
+»Central Sales Tax (CST)
+»Points of Sales (PoS)
+»Job Costing
+»Multilingual Capabilities
+»Techonological Advantages of Tally.ERP9
+»Application Management And control
+»Service Tax
+»Tax Deducted at Sources
+»Tax collected at Sources
+»Excise for Dealers
+»Excise for Manufacturers
+»Payroll Accounting and Compliance
+»Online help and support
+
+
+
+
+PROGRAMMING LANGUAGES
+
+C LANGUAGES
+
+C Language
+We hope to provide you with an easy step by step guide to programming in C. The course is split up into several sections, or lessons, which include C example programs for you to demonstrate what has been taught. Although the ordering of the sections does not have to be strictly followed, the sections become progressively more involved and assume background knowledge attained from previous sections.
+
+Duration 30 Days(80 hours)
+Table of Contents
+S.NO.	Chapters
+1	Introduction to C Programming
+2	Running C Programs
+3	Structure of C Programs
+4	Your First Program
+5	Data Types
+6	Input and Output Functions
+7	Introduction to DBMS
+8	Conditional Execution
+9	Structure and Nesting
+10	Functions and Prototypes
+11	Arrays
+12	Pointers
+13	Strings
+14	Structures
+15	File Handling
+
+
+
+
+C++ & OOPs
+
+C++ & OOPs
+Here's your chance to learn how to program the easy way in C++. Introduction to C++ Programming is a project-oriented course taught by a master programming instructor and published author. You'll get right to programming in this course--even if you have no prior programming experience! Before you know it, you'll be putting together programs, and you'll see how easy programming really is.
+
+Duration 30 Days(80 hours)
+Table of Contents
+Introduction to Programming
+Introduction Object Oriented Paradigm
+Data Types and Variables
+Storage Clases
+Operators
+One Dimensional Arrays
+Two Dimensional Arrays
+Pointers
+Strings
+Structure and Unions
+Pointer to Structure
+Preprocessor Directives
+Object Oriented Programming
+Classes and Objects
+Constructor and Destructor
+Copy Constructors
+Inheritance
+Friend Functions
+Pointer to Object
+Array of Objects
+Virtual Classes
+Dynaminc Memory Management
+Polymorphism
+Function Overloading
+Function Overriding
+Operator Overloading
+Abstract Classes
+Virtual Functions
+File Handling
+Project
+
+
+
+JAVA
+
+JAVA
+Java is a programming language and computing platform first released by Sun Microsystems in 1995. There are lots of applications and websites that will not work unless you have Java installed, and more are created every day. Java is fast, secure, and reliable. From laptops to datacenters, game consoles to scientific supercomputers, cell phones to the Internet, Java is everywhere!
+
+Duration 30 Days(80 hours)
+Table of Contents
+Introduction to Programming
+Introduction Object Oriented Paradigm
+Data Types and Variables
+Storage Clases
+Operators
+Control Statements
+Java OOPs Concepts
+Object and Class
+Method Overloding
+Constructor
+Static Keyword
+this keyword
+Inheritence
+Method Overriding
+Super keyword
+final keyword
+Run time polymorphism
+Dynamic Binding
+Abstract Class
+Interface
+Abstract vs interface
+Access Modifier
+Encapsulation
+Java Array
+Java String
+Exception Handling
+Java I/O
+Virtual Functions
+File Handling
+Project
+
+
+
+Andorid App
+
+
+Andorid App
+Android provides a rich application framework that allows you to build innovative apps and games for mobile devices in a Java language environment. The documents listed in the left navigation provide details about how to build apps using Android's various APIs.
+Android apps are written in the Java programming language. The Android SDK tools compile your code along with any data and resource files into an APK, an Android package, which is an archive file with an .apk suffix. One APK file contains all the contents of an Android app and is the file that Android-powered devices use to install the app.
+
+Duration 2 Months
+Courses Description
+»User interface with Menus, Tabs, Styleand Themes
+»Work with Activities, Intents, Services, Broadcast Receivers
+»Storing and retreiving data
+»Notify the user
+»Customize views
+»Working with Location based services
+»Graphics and Multimedia
+
+
+
+WEB DEGINING
+
+html,css,bootstrab
+

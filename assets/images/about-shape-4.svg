@@ -1,0 +1,49 @@
+<svg width="400" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Define radial gradient for fire color -->
+  <defs>
+    <radialGradient id="fireGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:rgb(255, 200, 0);stop-opacity:1" />
+      <stop offset="50%" style="stop-color:rgb(255, 80, 0);stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:rgb(255, 30, 0);stop-opacity:0.5" />
+    </radialGradient>
+  </defs>
+
+  <!-- Animated fire flames using paths with glowing gradient -->
+  <g>
+    <!-- First flame -->
+    <path d="M200 500 Q 170 420, 200 360 Q 230 420, 200 500" fill="url(#fireGradient)" opacity="0.8">
+      <animate attributeName="d" values="
+        M200 500 Q 170 420, 200 360 Q 230 420, 200 500;
+        M200 510 Q 160 440, 200 360 Q 240 440, 200 510;
+        M200 500 Q 170 420, 200 360 Q 230 420, 200 500" 
+        dur="2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.8; 1; 0.8" dur="2s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Second flame -->
+    <path d="M200 500 Q 180 460, 200 400 Q 220 460, 200 500" fill="url(#fireGradient)" opacity="0.6">
+      <animate attributeName="d" values="
+        M200 500 Q 180 460, 200 400 Q 220 460, 200 500;
+        M200 510 Q 170 470, 200 400 Q 230 470, 200 510;
+        M200 500 Q 180 460, 200 400 Q 220 460, 200 500" 
+        dur="1.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.6; 0.8; 0.6" dur="1.5s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Third flame -->
+    <path d="M200 480 Q 190 450, 200 420 Q 210 450, 200 480" fill="url(#fireGradient)" opacity="0.4">
+      <animate attributeName="d" values="
+        M200 480 Q 190 450, 200 420 Q 210 450, 200 480;
+        M200 490 Q 180 460, 200 420 Q 220 460, 200 490;
+        M200 480 Q 190 450, 200 420 Q 210 450, 200 480" 
+        dur="1s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.4; 0.6; 0.4" dur="1s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Fire Base Circle (glowing effect) -->
+  <circle cx="200" cy="500" r="20" fill="url(#fireGradient)">
+    <animate attributeName="r" values="20;25;20" dur="1.5s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.8;1;0.8" dur="1.5s" repeatCount="indefinite" />
+  </circle>
+</svg>

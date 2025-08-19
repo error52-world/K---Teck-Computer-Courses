@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Login Form</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<link href="https://fonts.googleapis.com/css?family=Poppins:600&display=swap" rel="stylesheet">
+	<script src="https://kit.fontawesome.com/a81368914c.js"></script>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #f6f6f6;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            max-width: 1000px;
+            padding: 20px;
+        }
+        .login-content {
+            width: 100%;
+            max-width: 450px;
+            padding: 40px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .login-content h2.title {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 2em;
+            color: #333;
+        }
+        .form-row {
+            margin-bottom: 20px;
+            position: relative;
+        }
+        .form-row label {
+            font-size: 1.1em;
+            color: #333;
+            position: absolute;
+            top: 15px;
+            left: 10px;
+            pointer-events: none;
+            transition: 0.3s ease;
+        }
+        .form-row input {
+            width: 100%;
+            padding: 15px;
+            font-size: 1.1em;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+            transition: 0.3s ease;
+            outline: none;
+        }
+        .form-row input:focus {
+            border-color: #3f51b5;
+            background-color: #fff;
+        }
+        .form-row input:focus + label,
+        .form-row input:not(:placeholder-shown) + label {
+            top: -10px;
+            left: 10px;
+            color: #3f51b5;
+            font-size: 0.9em;
+            font-weight: bold;
+        }
+        .form-row input:focus {
+            box-shadow: 0 0 5px rgba(63, 81, 181, 0.5);
+            transform: scale(1.05);
+        }
+        .form-row input:hover {
+            transform: scale(1.02);
+        }
+        button {
+            width: 100%;
+            padding: 15px;
+            font-size: 1.1em;
+            background-color: #3f51b5;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+        button:hover {
+            background-color: #283593;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Mobile-specific styles */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                padding: 10px;
+            }
+            .login-content {
+                padding: 20px;
+            }
+            .login-content h2.title {
+                font-size: 1.8em;
+            }
+            .form-row input {
+                font-size: 1em;
+                padding: 12px;
+            }
+            button {
+                padding: 12px;
+                font-size: 1em;
+            }
+        }
+
+        /* Tablet/Desktop-specific styles */
+        @media (min-width: 769px) {
+            .container {
+                flex-direction: row;
+            }
+            .login-content {
+                padding: 40px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+	<img class="wave" src="img/wave.png">
+	<div class="container">
+		<div class="img">
+			<img src="img/bg.svg">
+		</div>
+		<div class="login-content">
+			<form action="login" method="post">
+				<img src="assets/images/logo.jpg">
+				<h2 class="title">K Teck</h2>
+
+				<div class="form-row">
+					<input type="text" id="name" name="name" placeholder=" ">
+					<label for="name">Name:</label>
+				</div>
+				
+				<div class="form-row">
+					<input type="number" id="phone" name="phone" placeholder=" ">
+					<label for="phone">Phone:</label>
+				</div>
+
+				<div class="form-row">
+					<input type="email" id="email" name="email" placeholder=" ">
+					<label for="email">Email:</label>
+				</div>
+
+				<button type="submit">Login</button>
+            </form>
+        </div>
+    </div>
+    <script>
+		
+	</script>
+</body>
+</html>

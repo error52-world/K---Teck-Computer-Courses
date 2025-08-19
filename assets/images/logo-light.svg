@@ -1,0 +1,34 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Define glowing effect and blue gradient -->
+  <defs>
+    <!-- Blue Gradient for the letter fill -->
+    <linearGradient id="gradientKFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E90FF" />  <!-- Dodger Blue -->
+      <stop offset="100%" stop-color="#00BFFF" /> <!-- Deep Sky Blue -->
+    </linearGradient>
+
+    <!-- Gradient for the letter stroke -->
+    <linearGradient id="gradientKStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4169E1" />  <!-- Royal Blue -->
+      <stop offset="100%" stop-color="#4682B4" /> <!-- Steel Blue -->
+    </linearGradient>
+
+    <!-- Glow filter for the letter -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Stylish Blue "K" with gradient fill, stroke, and glow effect -->
+  <text x="80" y="170" font-size="160" font-family="Arial" font-weight="bold" fill="url(#gradientKFill)" stroke="url(#gradientKStroke)" stroke-width="4" filter="url(#glow)">
+    K
+    <!-- Animate scale of the letter -->
+    <animateTransform attributeName="transform" type="scale" from="1" to="1.2" dur="2s" repeatCount="indefinite" />
+    <!-- Animate fill color change for a dynamic glow effect -->
+    <animate attributeName="fill" values="url(#gradientKFill);#00BFFF;url(#gradientKFill)" dur="4s" repeatCount="indefinite" />
+  </text>
+</svg>

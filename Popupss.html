@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Popup</title>
+    <style>
+        /* Basic Reset */
+        .asda {
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+
+        .modal-content {
+            background-color: #f6f4f4;
+            margin: 10% auto;
+            padding: 20px;
+            max-width: 400px;
+            text-align: center;
+            position: relative;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        .modal-content img {
+            width: 100px;
+            margin-bottom: 20px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"] {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+        }
+
+        button {
+            background-color: #000;
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+
+            background-color: #c3cc0c;
+        }
+    </style>
+</head>
+<body>
+    <div class="asda">
+        <!-- Add more product cards as needed -->
+    </div>
+
+    <!-- Welcome Offer Popup Modal -->
+    <div id="offer-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <img src="./assets/images/logo.jpg" alt="Offer Image">
+            <h2>WELCOME !!!</h2>
+            <p>SIGN UP TO GET INFORMATION</p>
+            <form id="signup-form">
+                <input type="text" id="first-name" name="first-name" placeholder="Name" required><br>
+                <input type="email" id="email" name="email" placeholder="Email" required><br>
+                <input type="tel" id="phone" name="phone" placeholder="Phone" required><br>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Get the modal
+        const modal = document.getElementById("offer-modal");
+
+        // Get the <span> element that closes the modal
+        const closeBtn = document.querySelector(".close-btn");
+
+        // Check if the popup has been shown already
+        window.onload = function() {
+            if (!sessionStorage.getItem('popupShown')) {
+                // Show the modal after 2 seconds
+                setTimeout(() => {
+                    modal.style.display = "block";
+                }, 2000);
+
+                // Mark that the popup has been shown in this session
+                sessionStorage.setItem('popupShown', 'true');
+            }
+        }
+
+        // Close the modal when the user clicks on the close button
+        closeBtn.onclick = function() {
+            modal.style.display = "none";
+        }
+
+        // Close the modal when the user clicks anywhere outside of it
+        window.onclick = function(event) {
+            if (event.target === modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>

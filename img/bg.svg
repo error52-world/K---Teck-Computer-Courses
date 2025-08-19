@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Computer Body -->
+  <rect x="20" y="50" width="160" height="100" rx="10" ry="10" fill="#5a5a5a" />
+  <rect x="30" y="60" width="140" height="80" rx="5" ry="5" fill="#e0e0e0" />
+  
+  <!-- Screen -->
+  <rect x="40" y="70" width="120" height="60" rx="5" ry="5" fill="#f0f0f0" />
+  
+  <!-- Loading Circles -->
+  <circle cx="60" cy="100" r="5" fill="#007BFF">
+    <animate attributeName="r" values="5;10;5" dur="1s" repeatCount="indefinite" begin="0s" />
+  </circle>
+  <circle cx="100" cy="100" r="5" fill="#007BFF">
+    <animate attributeName="r" values="5;10;5" dur="1s" repeatCount="indefinite" begin="0.2s" />
+  </circle>
+  <circle cx="140" cy="100" r="5" fill="#007BFF">
+    <animate attributeName="r" values="5;10;5" dur="1s" repeatCount="indefinite" begin="0.4s" />
+  </circle>
+
+  <!-- Computer Base -->
+  <rect x="60" y="155" width="80" height="10" rx="5" ry="5" fill="#5a5a5a" />
+  <rect x="70" y="165" width="60" height="5" rx="2" ry="2" fill="#5a5a5a" />
+</svg>

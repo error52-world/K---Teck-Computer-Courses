@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <style>
+      
+        .container {
+            display: flex;
+            margin: 10px 80px; /* Moved down by adding 40px margin from the top */
+        }
+
+        /* Sidebar styling */
+        .sidebar {
+            width: 35%;
+            padding:15px;
+            border-right: 2px solid #ddd;
+        }
+
+        .sidebar button {
+            width: 100%;
+            background-color: #81bacc;
+            color: white;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: none;
+            text-align: left;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .sidebar .dropdown-btn {
+            background-color: #d5e954;
+            color: rgb(12, 10, 10);
+            font-size: 18px;
+            border: none;
+            cursor: pointer;
+            text-align: left;
+            outline: none;
+            padding: 12px;
+            width: 100%;
+        }
+
+        .sidebar .dropdown-container {
+            display: none;
+            background-color: #f9f9f9;
+            padding-left: 8px;
+        }
+
+        .sidebar .dropdown-container a {
+            padding: 8px 8px 8px 16px;
+            display: block;
+            text-decoration: none;
+            color: rgb(186, 4, 4);
+        }
+
+        .sidebar .dropdown-container a:hover {
+            background-color: #ddd;
+        }
+
+        /* Main content section */
+        .content {
+            width: 75%;
+            padding: 20px;
+            background-color: white;
+            border: 1px solid #b32e2e;
+            border-radius: 5px;
+        }
+
+        .content h2 {
+            background-color: #dd9640;
+            color: rgb(6, 1, 1);
+            padding: 10px;
+            border-radius: 5px 5px 0 0;
+        }
+
+        .content p, .content ul {
+            margin: 20px 0;
+        }
+
+        .content ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        .content ul li {
+            padding: 8px 0;
+            font-size: 16px;
+        }
+    </style>
+ 
+  <!-- 
+    - primary meta tag
+  -->
+  <title>K Tech</title>
+  <link rel="shortcut icon" href="./assets/images/logo.jpg" type="image/svg+xml">
+  
+  <link rel="stylesheet" href="./assets/css/kteckk.css">
+
+  <!-- 
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700;800&family=Poppins:wght@400;500&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+  <!-- 
+    - #HEADER
+  -->
+
+  <header class="headerr" data-header>
+    <div class="container">
+
+      <a href="#" class="logo">
+         <img src="./assets/images/logo.jpg" width="100" height="50" alt="K teck logo">
+      </a>
+
+      <nav class="navbar" data-navbar>
+
+        <div class="wrapper">
+          <a href="#" class="logo">
+            <img src="./assets/images/logo.svg" width="162" height="50" alt="K teck logo">
+          </a>
+
+          <button class="nav-close-btn" aria-label="close menu" data-nav-toggler>
+            <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+          </button>
+        </div>
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <a href="#home" class="navbar-link" data-nav-link>Home</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#about" class="navbar-link" data-nav-link>About</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#courses" class="navbar-link" data-nav-link>Courses</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#blog" class="navbar-link" data-nav-link>Blog</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#" class="navbar-link" data-nav-link>Contact</a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+  </header>
+  <main>
+    <article>
+      <div class="container">
+        <!-- Sidebar for course categories -->
+        <div class="sidebar">
+            <button class="dropdown-btn">Nielit Courses</button>
+            <div class="dropdown-container">
+                <a href="#" onclick="showContent('a_level')">A Level</a>
+                <a href="#" onclick="showContent('ccc')">CCC</a>
+                <a href="#" onclick="showContent('o_level')">O Level</a>
+              
+            </div>
+    
+            <button class="dropdown-btn">Regular Courses</button>
+            <div class="dropdown-container">
+                <a href="#" onclick="showContent('course_a')">DCA</a>
+                <a href="#" onclick="showContent('course_b')">DTP</a>
+                <a href="#" onclick="showContent('course_c')">TALLY</a>
+            </div>
+    
+            <button class="dropdown-btn">Programming Language </button>
+            <div class="dropdown-container">
+                <a href="#" onclick="showContent('andorid')">Andorid App</a>
+                <a href="#" onclick="showContent('clan')">C Language</a>
+                <a href="#" onclick="showContent('java')">JAVA</a>
+                <a href="#" onclick="showContent('cpp')">C++ And Opps</a>
+            </div>
+    
+            <button class="dropdown-btn">Engineering Courses</button>
+            <div class="dropdown-container">
+                <a href="#" onclick="showContent('eng_course_1')">Auto CAD Mechanical</a>
+                <a href="#" onclick="showContent('eng_course_7')">Auto CAD Civil</a>
+                <a href="#" onclick="showContent('eng_course_8')">Auto CAD Electrical</a>
+                <a href="#" onclick="showContent('eng_course_2')">CATIA</a>
+                <a href="#" onclick="showContent('eng_course_3')">Solid Work 2</a>
+                <a href="#" onclick="showContent('eng_course_4')">Staad Pro</a>
+                <a href="#" onclick="showContent('eng_course_5')">Creo</a>
+                <a href="#" onclick="showContent('eng_course_6')">3D Studio MAX 2</a>
+                
+
+            </div>
+    
+            <button class="dropdown-btn">Typing</button>
+            <div class="dropdown-container">
+                <a href="#" onclick="showContent('typing_basics')">Typing Basics</a>
+            </div>
+    
+            <button class="dropdown-btn">Diploma in Financial Accounting</button>
+            <div class="dropdown-container">
+                <a href="#" onclick="showContent('accounting')">Accounting</a>
+            </div>
+    
+            <button class="dropdown-btn">O Level</button>
+            <div class="dropdown-container">
+                <a href="#" onclick="showContent('o_level_1')">O Level 1</a>
+            </div>
+    
+            <button class="dropdown-btn">SAP FICO</button>
+            <div class="dropdown-container">
+                <a href="#" onclick="showContent('sap_fico')">SAP Course 1</a>
+            </div>
+    
+            <button class="dropdown-btn">Googal Sketchup</button>
+            <div class="dropdown-container">
+                <a href="#" onclick="showContent('sketchup_basics')">Sketchup Basics</a>
+            </div>
+        </div>
+    
+        <!-- Main content area -->
+        <div class="content">
+            <h2 id="course-title">CCC</h2>
+            <p id="course-description">
+                Candidates will have to study various topics under as many as 8 units. Candidates will get aware of the basic functioning of the computer after studying based on the syllabus. The units covered under the syllabus of CCC computer course are as follows:
+            </p>
+            <ul id="course-list">
+                <li>Introduction to computer</li>
+                <li>Introduction to GUI Based Operating System</li>
+                <li>Elements of Word Processing</li>
+                <li>Spreadsheets</li>
+                <li>Computer communication and Internet</li>
+                <li>WWW and web browsers</li>
+                <li>Communication and Collaboration</li>
+                <li>Making small presentations</li>
+                <li>Social Networking, Social Governance and E-mail</li>
+                <li>Digital Financial Tools and Applications</li>
+                <li>Overview of Future skills & Cyber Security</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script>
+        // Dropdown functionality
+        var dropdowns = document.getElementsByClassName("dropdown-btn");
+        for (var i = 0; i < dropdowns.length; i++) {
+            dropdowns[i].addEventListener("click", function () {
+                this.classList.toggle("active");
+                var dropdownContent = this.nextElementSibling;
+                if (dropdownContent.style.display === "block") {
+                    dropdownContent.style.display = "none";
+                } else {
+                    dropdownContent.style.display = "block";
+                }
+            });
+        }
+    
+        // Content switching functionality
+        function showContent(course) {
+            var courseTitle = document.getElementById("course-title");
+            var courseDescription = document.getElementById("course-description");
+            var courseList = document.getElementById("course-list");
+    
+            if (course === 'a_level') {
+                courseTitle.innerText = "A Level";
+                courseDescription.innerText = "DOEACC ‘A’ Level Course is the second level of DOEACC IT Professional Course.It comes after ‘O’ Level. It is equivalent to advance diploma course in Computer Application as recognized by Govt. of India for Job purposes. Duration of the course is 1½ Year for direct entry and 1 Year for ‘O’ level qualifiers. The course starts in the month of January and July every year. Admission notice will published in the local daily newspaper of Nagaland about 1 month prior to the commencement of course.";
+                courseList.innerHTML = "<li>A1-R4 IT Tools and Business Systems</li> <li>A2-R4 Internet Technology and Web Design</li> <li>A3-R4 Programming and Problem Solving through 'C' language</li> <li>A4-R4 Computer System Architecture</li> <li>A5-R4 Structured System Analysis & Design</li> <li>A6-R4 Data Structure through C++</li> <li>A7-R4 Introduction to DBMS</li>   <li>A8-R4 Basics of OS, Unix & Shell Programming</li>  <li>A9-R4 Data Communication and Network Technologies</li>  <li>A10.1-R4 Introduction to Object Oriented Programming Through JAVA</li> <li>A10.2-R4 Software Testing and Quality Management</li>  <li>Practical Papers & Project</li> <li>PR-1 Practical -1 Based on A1, A2, A3, A4 Papers syllabus</li> <li>PR-2 Practical -2 Based on A5, A6, A7, A8, A9, A10 Papers Syllabus</li>    <li>PJ Project Work</li>";
+            } else if (course === 'ccc') {
+                courseTitle.innerText = "CCC";
+                courseDescription.innerText = "CCC is the basic computer course specially designed by NIELIT which includes Fundamentals of Computer, computer handling on Windows environment, MS-office tools, Internet and its applications. This course is directed towards imparting basic computer skills and awareness to the masses viz. students, office goers, housewives, etc. Duration 2 months @ 2 hrs per day";
+                courseList.innerHTML = "  <li>Introduction to Computer</li> <li>Introduction to GUI based OS</li> <li>Elements of Word Processing</li>  <li>Spreadsheets</li> <li>Computer Communication & Internet</li> <li>WWW and Web browsers</li>  <li>Communication & Collaboration</li>  <li>Making Small presentation</li>";
+            } else if (course === 'o_level') {
+                courseTitle.innerText = "O Level";
+                courseDescription.innerText = "DOEACC ‘O’ Level Course is a foundation Course of DOEACC Society in the field of Information Technology. The duration of the course is 1  Year (2 semesters of 6 months each). The next level IT course of DOEACC Society is DOEACC ‘A’Level which is equivalent to advance diploma course in Computer Application.The course starts in the month of January and July every year. Admission notice is published in the local daily newspaper of Nagaland about 1 month prior to commencement.";
+                courseList.innerHTML = "<li>Duration 1½year </li>   <li>M1-R4 IT Tools and Business Systems</li>   <li>M2-R4 Internet Technology and Web Design</li>   <li>M3-R4 Programming and Problem Solving through ‘C’ language</li>   <li>M4.1-R4 Application of .NET Technology</li>   <li>M4.2-R4 Introduction to Multimedia</li>   <li>Practical Papers & Project</li>   <li>PR-1 Practical based on the theory papers of the syllabus</li>   <li>PJ Project Work</li>";
+            
+            } else if (course === 'course_a') {
+                courseTitle.innerText = "DCA";
+                courseDescription.innerText = "Diploma in Computer Applications acronym is DCA. The persons who are good at maths and interested in computer technology can go on to Diploma in Computer Application. This course gives the overlay of computer applications. There is demand for skilled person for handling Computer Applications.";
+                courseList.innerHTML = "  <li>Duration: 6 Months</li> <li>Fundamental of Computer</li>      <li>M.S. Windows, DOS, Linux</li>     <li>Creating and managing Professional Document with Office Word</li>     <li>Presenting and Managing Data Effectively with M.S. Excel</li>     <li>Delivering Presentation Using M.S. PowerPoint</li>     <li>Basic Concept of Digital Financial Services</li>     <li>Basic Hardware and Networking</li>     <li>Knowledge of E-mail, Chatting, Social Networking Sites, Railway Reservation</li>     <li>Designing and Managing Database with M.S. Access</li>     <li>Web Page Design with HTML</li> ";
+            } else if (course === 'course_b') {
+                courseTitle.innerText = "DTP";
+                courseDescription.innerText = "Desktop publishing uses computer applications, digital graphics, and multimedia formatting to create electronic documents and presentations. Desktop publishing can create digital pages that are meant to be viewed electronically, as well as virtual pages which are  transferred to physically printed pages.";
+                courseList.innerHTML = "  <li>Duration: 3 Months</li> <li>Page Maker <p>This course introduces students to the concepts of desktop publishing using Microsoft Word, clip art, and PageMaker. Concepts covered include creating business cards, letterheads, flyers, brochures, newsletters, and booklets.</p></li>  <li>Corel Draw<p>Corel Corporation developed and released a software program called CorelDRAW, a vector graphics editor. The software is a robust graphics suite, providing many features for users to edit graphics. These features include contrast adjustment, color balancing, adding special effects like borders to images, and it is capable of working with multiple layers and multiple pages.</p></li>  <li>Photoshop <p>An image editing software developed and manufactured by Adobe Systems Inc. Photoshop is considered one of the leaders in photo editing software. The software allows users to manipulate, crop, resize, and correct color on digital photos. The software is particularly popular amongst professional photographers and graphic designers.</p></li>";
+              } else if (course === 'course_c') {
+                courseTitle.innerText = "TALLY";
+                courseDescription.innerText = "Tally With GST";
+                courseList.innerHTML = "  <li>Duration: 6 Months</li>     <li>Basic of Accounting</li>     <li>Fundamental of Tally.ERP9</li>     <li>Accounting Masters in Tally.ERP9</li>     <li>Inventory in Tally.ERP9</li>     <li>Voucher Entry in Tally.ERP9</li>     <li>Advanced Accounting in Tally.ERP9</li>     <li>Advanced Inventory in Tally.ERP9</li>     <li>Value Added Tax (VAT)</li>     <li>Central Sales Tax (CST)</li>     <li>Points of Sales (PoS)</li>     <li>Job Costing</li>     <li>Multilingual Capabilities</li>     <li>Technological Advantages of Tally.ERP9</li>     <li>Application Management and Control</li>     <li>Service Tax</li>     <li>Tax Deducted at Source (TDS)</li>     <li>Tax Collected at Source (TCS)</li>     <li>Excise for Dealers</li>     <li>Excise for Manufacturers</li>     <li>Payroll Accounting and Compliance</li>     <li>Online Help and Support</li>";
+              } else if (course === 'andorid') {
+                courseTitle.innerText = "Andorid App";
+                courseDescription.innerText = "Android provides a rich application framework that allows you to build innovative apps and games for mobile devices in a Java language environment. The documents listed in the left navigation provide details about how to build apps using Android's various APIs. Android apps are written in the Java programming language. The Android SDK tools compile your code along with any data and resource files into an APK, an Android package, which is an archive file with an .apk suffix. One APK file contains all the contents of an Android app and is the file that Android-powered devices use to install the app.";
+                courseList.innerHTML = "  <li>Duration: 2 Months</li>     <li>1. User interface with Menus, Tabs, Styles, and Themes</li>      <li>2. Work with Activities, Intents, Services, Broadcast Receivers</li>     <li>3. Storing and retrieving data</li>     <li>4. Notify the user</li>     <li>5. Customize views</li>     <li>6. Working with Location-based services</li>     <li>7. Graphics and Multimedia</li>";
+            } else if (course === 'clan') {
+                courseTitle.innerText = "C Language";
+                courseDescription.innerText = "We hope to provide you with an easy step by step guide to programming in C. The course is split up into several sections, or lessons, which include C example programs for you to demonstrate what has been taught. Although the ordering of the sections does not have to be strictly followed, the sections become progressively more involved and assume background knowledge attained from previous sections.";
+                courseList.innerHTML = "  <li>Duration: 30 Days (80 hours)</li>     <li>1. Introduction to C Programming</li>     <li>2. Running C Programs</li>     <li>3. Structure of C Programs</li>     <li>4. Your First Program</li>     <li>5. Data Types</li>     <li>6. Input and Output Functions</li>     <li>7. Introduction to DBMS</li>     <li>8. Conditional Execution</li>     <li>9. Structure and Nesting</li>     <li>10. Functions and Prototypes</li>     <li>11. Arrays</li>     <li>12. Pointers</li>     <li>13. Strings</li>     <li>14. Structures</li>     <li>15. File Handling</li> ";
+            } else if (course === 'java') {
+                courseTitle.innerText = "Java";
+                courseDescription.innerText = "Java is a programming language and computing platform first released by Sun Microsystems in 1995. There are lots of applications and websites that will not work unless you have Java installed, and more are created every day. Java is fast, secure, and reliable. From laptops to datacenters, game consoles to scientific supercomputers, cell phones to the Internet, Java is everywhere!";
+                courseList.innerHTML = "  <li>Duration: 30 Days (80 hours)</li>     <li>1. Introduction to Programming</li>     <li>2. Introduction to Object Oriented Paradigm</li>     <li>3. Data Types and Variables</li>     <li>4. Storage Classes</li>     <li>5. Operators</li>     <li>6. Control Statements</li>     <li>7. Java OOPs Concepts</li>     <li>8. Object and Class</li>     <li>9. Method Overloading</li>     <li>10. Constructor</li>     <li>11. Static Keyword</li>     <li>12. this keyword</li>     <li>13. Inheritance</li>     <li>14. Method Overriding</li>     <li>15. Super keyword</li>     <li>16. final keyword</li>     <li>17. Run Time Polymorphism</li>     <li>18. Dynamic Binding</li>     <li>19. Abstract Class</li>     <li>20. Interface</li>     <li>21. Abstract vs Interface</li>     <li>22. Access Modifier</li>     <li>23. Encapsulation</li>     <li>24. Java Array</li>     <li>25. Java String</li>     <li>26. Exception Handling</li>     <li>27. Java I/O</li>     <li>28. Virtual Functions</li>     <li>29. File Handling</li>     <li>30. Project</li>";
+            } else if (course === 'cpp') {
+                courseTitle.innerText = "C++ and Opps";
+                courseDescription.innerText = "Here's your chance to learn how to program the easy way in C++. Introduction to C++ Programming is a project-oriented course taught by a master programming instructor and published author. You'll get right to programming in this course--even if you have no prior programming experience! Before you know it, you'll be putting together programs, and you'll see how easy programming really is";
+                courseList.innerHTML = "  <li>Duration: 30 Days (80 hours)</li>     <li>1. Introduction to Programming</li>     <li>2. Introduction to Object Oriented Paradigm</li>     <li>3. Data Types and Variables</li>     <li>4. Storage Classes</li>     <li>5. Operators</li>     <li>6. One Dimensional Arrays</li>     <li>7. Two Dimensional Arrays</li>     <li>8. Pointers</li>     <li>9. Strings</li>     <li>10. Structure and Unions</li>     <li>11. Pointer to Structure</li>     <li>12. Preprocessor Directives</li>     <li>13. Object Oriented Programming</li>     <li>14. Classes and Objects</li>     <li>15. Constructor and Destructor</li>     <li>16. Copy Constructors</li>     <li>17. Inheritance</li>     <li>18. Friend Functions</li>     <li>19. Pointer to Object</li>     <li>20. Array of Objects</li>     <li>21. Virtual Classes</li>     <li>22. Dynamic Memory Management</li>     <li>23. Polymorphism</li>     <li>24. Function Overloading</li>     <li>25. Function Overriding</li>     <li>26. Operator Overloading</li>     <li>27. Abstract Classes</li>     <li>28. Virtual Functions</li>     <li>29. File Handling</li>     <li>30. Project</li>";
+
+            } else if (course === 'eng_course_1') {
+                courseTitle.innerText = "Auto CAD";
+                courseDescription.innerText = "Auto CAD Mechanical Software is used for manufacturing, purpose built to accelarate the Mechanical design process. It includes all the functionality of Auto CAD";
+                courseList.innerHTML = "<li>Duration 45 Days</li> <li>AutoCAD 2D Course Module</li> <li>»Basic of CAD</li> <li>»Creating Orthographing, Isometric & Perspective Drawings</li> <li>»Modifying AutoCAD Drawings</li> <li>»Creating & Editing Hatching Utilities/Text</li> <li>»Enquire Information-List,Id, Distance, Area</li> <li>»Dimensioning</li> <li>»Creating & Editing Block</li> <li>»Design Center</li> <li>»Xref</li> <li>»Scripts Files</li> <li>»Plotting</li> <li> AutoCAD 3D Course Module </li> <li>»3D Modeling Concepts in AutoCAD</li> <li>»Viewpoint & UCS</li> <li>»Wireframe Modeling & Editing</li> <li>»Solid, Mesh, Surface(Modeling & Editing)</li> <li>»Materials, Light & Rendering</li> <li>»Working with images</li>  <li>»Import & Export</li>";
+
+              } else if (course === 'eng_course_7') {
+                courseTitle.innerText = "Auto CAD Civil";
+                courseDescription.innerText = "";
+                courseList.innerHTML = "<sjdh>";
+
+                } else if (course === 'eng_course_8') {
+                courseTitle.innerText = "Auto CAD Electrical";
+                courseDescription.innerText = "";
+                courseList.innerHTML = "<sjdh>";
+              
+
+            } else if (course === 'eng_course_2') {
+                courseTitle.innerText = "Engineering Course 2";
+                courseDescription.innerText = "Advanced engineering concepts are covered in this course...";
+                courseList.innerHTML = "<li>Fluid Dynamics</li><li>Thermodynamics</li>";
+
+              } else if (course === 'eng_course_3') {
+                courseTitle.innerText = "Engineering Course 1";
+                courseDescription.innerText = "This course covers engineering fundamentals...";
+                courseList.innerHTML = "<li>Basic Mechanics</li><li>Engineering Design</li>";
+
+              } else if (course === 'eng_course_4') {
+                courseTitle.innerText = "Engineering Course 1";
+                courseDescription.innerText = "This course covers engineering fundamentals...";
+                courseList.innerHTML = "<li>Basic Mechanics</li><li>Engineering Design</li>";
+
+              } else if (course === 'eng_course_5') {
+                courseTitle.innerText = "Engineering Course 1";
+                courseDescription.innerText = "This course covers engineering fundamentals...";
+                courseList.innerHTML = "<li>Basic Mechanics</li><li>Engineering Design</li>";
+
+              } else if (course === 'eng_course_6') {
+                courseTitle.innerText = "Engineering Course 1";
+                courseDescription.innerText = "This course covers engineering fundamentals...";
+                courseList.innerHTML = "<li>Basic Mechanics</li><li>Engineering Design</li>";
+
+            } else if (course === 'typing_basics') {
+                courseTitle.innerText = "Typing Basics";
+                courseDescription.innerText = "This course teaches basic typing skills...";
+                courseList.innerHTML = "<li>Lesson 1</li><li>Lesson 2</li>";
+            } else if (course === 'accounting') {
+                courseTitle.innerText = "Diploma in Financial Accounting";
+                courseDescription.innerText = "This course provides an introduction to financial accounting...";
+                courseList.innerHTML = "<li>Financial Statements</li><li>Accounting Principles</li>";
+            } else if (course === 'o_level_1') {
+                courseTitle.innerText = "O Level 1";
+                courseDescription.innerText = "O Level 1 focuses on introductory computing topics...";
+                courseList.innerHTML = "<li>Topic A</li><li>Topic B</li>";
+            } else if (course === 'sap_fico') {
+                courseTitle.innerText = "SAP FICO";
+                courseDescription.innerText = "SAP FICO covers financial accounting modules...";
+                courseList.innerHTML = "<li>Module 1</li><li>Module 2</li>";
+            } else if (course === 'sketchup_basics') {
+                courseTitle.innerText = "Sketchup Basics";
+                courseDescription.innerText = "Learn basic modeling techniques using Google SketchUp...";
+                courseList.innerHTML = "<li>Tool 1</li><li>Tool 2</li>";
+            }
+        }
+    </script>
+    
+
+
+    </article>
+  </main>
+  <!-- 
+    - #FOOTER
+  -->
+
+  <footer class="footer" style="background-image: url('./assets/images/footer-bg.png')">
+
+    <div class="footer-top section">
+      <div class="container grid-list">
+
+        <div class="footer-brand">
+
+          <a href="#" class="logo">
+            <img src="./assets/images/logo.jpg" width="162" height="50" alt="K teck logo">
+          </a>
+
+          <p class="footer-brand-text">
+            K- Teck Computer Centre
+          </p>
+
+          <div class="wrapper">
+            <span class="span">Add:</span>
+
+            <address class="address" style="color: red;">Near Bhanu Medical Store Khajani Bazar ,Uttar Pradesh 273212</address>
+            
+          </div>
+
+          <div class="wrapper">
+            <span class="span">Call:</span>
+
+            <a href="8808774238" class="footer-link">+91 8808774238</a>
+          </div>
+
+          <div class="wrapper">
+            <span class="span">Email:</span>
+
+            <a href="ktech@K teck.com" class="footer-link">kteck.com</a>
+          </div>
+
+        </div>
+
+        <ul class="footer-list">
+
+          <li>
+            <p class="footer-list-title">Online Platform</p>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">About</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Courses</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Instructor</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Events</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Instructor Profile</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Purchase Guide</a>
+          </li>
+
+        </ul>
+
+        <ul class="footer-list">
+
+          <li>
+            <p class="footer-list-title">Links</p>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Contact Us</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Gallery</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">News & Articles</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">FAQ's</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Sign In/Registration</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Coming Soon</a>
+          </li>
+
+        </ul>
+
+        <div class="footer-list">
+
+          <p class="footer-list-title">Contacts</p>
+
+          <p class="footer-list-text">
+            Enter your email address to register to our subscription
+          </p>
+
+          <form action="" class="newsletter-form">
+            <input type="email" name="email_address" placeholder="Your email" required class="input-field">
+
+            <button type="submit" class="btn has-before">
+              <span class="span">Subscribe</span>
+              
+
+              <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+            </button>
+          </form>
+          <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d114020.28964628746!2d83.436397!3d26.740098!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3991446a0c332489%3A0x1ff3f97fdcc6bfa2!2sGorakhpur%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1728283953752!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+          <ul class="social-list">
+
+            <li>
+              <a href="#" class="social-link">
+                <ion-icon name="logo-facebook"></ion-icon>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="social-link">
+                <ion-icon name="logo-linkedin"></ion-icon>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="social-link">
+                <ion-icon name="logo-instagram"></ion-icon>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="social-link">
+                <ion-icon name="logo-twitter"></ion-icon>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="social-link">
+                <ion-icon name="logo-youtube"></ion-icon>
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+    </div>
+    <div class="map">
+      
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+
+        <p class="copyright">
+          Copyright 2024 All Rights Reserved by <a href="#" class="copyright-link">Sachin</a>
+          
+        </p>
+
+      </div>
+    </div>
+
+  </footer>
+</body>
+
+</html>
